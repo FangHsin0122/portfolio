@@ -1,32 +1,54 @@
-# React + TypeScript + Vite
+# Cindy Li — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+My personal portfolio site: who I am, the engineering projects I've built, and life beyond engineering.
 
-Currently, two official plugins are available:
+**Live site:** https://fanghsin0122.github.io/portfolio/ (not live yet; deployment is being set up)
+**Status:** work in progress. The page structure is in place, and the content is coming next.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech stack
 
-## React Compiler
+- **React 19** for the UI, written as reusable components
+- **TypeScript** for type-checked code
+- **Tailwind CSS 4** for styling
+- **Vite 8** for the dev server and production build
+- **GitHub Pages** for hosting (automatic deployment with GitHub Actions is being set up)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Pages
 
-## Expanding the Oxlint configuration
+| Page | File | What's on it |
+|---|---|---|
+| Home | `index.html` | Hero, about, featured projects, timeline, more projects, contact |
+| Beyond | `beyond.html` | Life outside engineering |
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+Each page is its own HTML file with its own small React app, so there's no client-side router.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Run locally
+
+Requires [Node.js](https://nodejs.org/) 20.19+ or 22.12+ (Vite 8's minimum).
+
+```bash
+npm install       # install dependencies
+npm run dev       # dev server at http://localhost:5173/portfolio/
+npm run build     # type-check and build the production site into dist/
+npm run preview   # serve dist/ locally to check the production build
+npm run lint      # check the code with oxlint
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+The site is served from `/portfolio/` (set by `base` in `vite.config.ts`), so local URLs include `/portfolio/` too.
+
+## Project structure
+
+```
+.
+├── index.html             Home page
+├── beyond.html            Beyond page
+├── vite.config.ts         base path, Tailwind, and the two page entries
+├── public/                files copied as-is (favicon)
+└── src/
+    ├── main.tsx           starts the Home page
+    ├── beyond.tsx         starts the Beyond page
+    ├── links.ts           page URLs that work locally and on GitHub Pages
+    ├── index.css          Tailwind import
+    ├── pages/             one component per page
+    └── components/        page sections and the shared Section layout
+```
