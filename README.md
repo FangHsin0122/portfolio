@@ -3,6 +3,7 @@
 My personal portfolio site: who I am, the engineering projects I've built, and life beyond engineering.
 
 **Live site:** https://fanghsin0122.github.io/portfolio/ (not live yet; deployment is being set up)
+
 **Status:** work in progress. The page structure is in place, and the content is coming next.
 
 ## Tech stack
