@@ -2,7 +2,7 @@
 
 My personal portfolio site: who I am, the engineering projects I've built, and life beyond engineering.
 
-**Live site:** https://fanghsin0122.github.io/portfolio/ (not live yet; deployment is being set up)
+**Live site:** https://fanghsin0122.github.io/portfolio/
 
 **Status:** work in progress. The page structure is in place, and the content is coming next.
 
@@ -12,7 +12,7 @@ My personal portfolio site: who I am, the engineering projects I've built, and l
 - **TypeScript** for type-checked code
 - **Tailwind CSS 4** for styling
 - **Vite 8** for the dev server and production build
-- **GitHub Pages** for hosting (automatic deployment with GitHub Actions is being set up)
+- **GitHub Pages** for hosting, deployed by **GitHub Actions** on every push to `main` (`.github/workflows/deploy.yml`)
 
 ## Pages
 
