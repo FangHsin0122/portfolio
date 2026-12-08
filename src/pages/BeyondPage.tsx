@@ -8,7 +8,7 @@ export default function BeyondPage() {
     <>
       <Navbar />
       <main>
-        <Section id="beyond" title="Beyond the Resume">
+        <Section id="beyond" title="What My Resume Doesn't Tell You">
           <p>Placeholder: headline about who I am outside of work.</p>
           <p>Placeholder: 3–4 themes with photos (from 2-Beyond.txt).</p>
           <p>
