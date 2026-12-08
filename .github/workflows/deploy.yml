@@ -1,5 +1,5 @@
 # Builds the site and publishes it to GitHub Pages on every push to main.
-# If lint or the build fails, nothing is published and the live site stays as it was.
+# If lint, the tests, or the build fails, nothing is published and the live site stays as it was.
 name: Deploy to GitHub Pages
 
 on:
