@@ -5,7 +5,7 @@ export default function Hero() {
       <p className="mt-4 max-w-2xl text-lg">
         Hi! I’m Cindy,
         <br />
-        a software engineer with a background in CS and control engineering. I’m drawn to the
+        A software engineer with a background in CS and control engineering. I’m drawn to the
         intersection of AI and control, where software turns perception into decisions and
         decisions into action.
       </p>
