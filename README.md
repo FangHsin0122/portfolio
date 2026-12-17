@@ -20,6 +20,7 @@ My personal portfolio site: who I am, the engineering projects I've built, and l
 |---|---|---|
 | Home | `index.html` | Hero, about, featured projects, timeline, more projects, contact |
 | Beyond | `beyond.html` | Life outside engineering |
+| Under Control (prototype) | `public/under-control.html` | A small game prototype (v0.1). Plain HTML, copied as-is by Vite |
 
 Each page is its own HTML file with its own small React app, so there's no client-side router.
 
@@ -44,7 +45,7 @@ The site is served from `/portfolio/` (set by `base` in `vite.config.ts`), so lo
 ├── index.html             Home page
 ├── beyond.html            Beyond page
 ├── vite.config.ts         base path, Tailwind, and the two page entries
-├── public/                files copied as-is (favicon)
+├── public/                files copied as-is (favicon, the game prototype)
 └── src/
     ├── main.tsx           starts the Home page
     ├── beyond.tsx         starts the Beyond page
